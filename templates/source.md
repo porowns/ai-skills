@@ -1,37 +1,33 @@
 ---
 title: "Full title of the book, talk, article or standard"
 author: "Author(s)"
-year: 2024
+year: 2026
 type: book            # book | article | talk | standard | course | docs
-slug: author-short-title
+slug: {{slug}}
 status: in-progress   # in-progress | digested
-skills: []            # skill folder names this source feeds
+learnings: []         # learning ids extracted from this source
 ---
 
-# {{Title}}: digest
+# Title: digest
 
 ## Why this source
 
-One paragraph: what it covers and why it's worth turning into skills.
+One paragraph: what it covers, why it's worth learning from, and how much you trust it.
 
-## Key ideas
+## Overview
 
-Write each idea in your own words. Note where it is in the source (chapter or page) so you can go back to it.
+A short map of the source, so you can come back to it later: main argument and chapter structure. Paraphrase only.
 
-### Idea 1 (Ch. N)
+## Learnings extracted
 
-- What it says.
-- **Actionable rule:** the thing an agent should actually do.
-- **Applies when / doesn't apply when:**
-
-### Idea 2 (Ch. N)
+| Learning | Location | Notes |
+|---|---|---|
+| `domain/topic/slug` | Ch. N | |
 
 ## Disagreements and caveats
 
-Where you think the source is dated, context-specific, or where other sources disagree.
+Where you think the source is dated or context-specific, or where it conflicts with other sources or with your own experience.
 
-## Candidate skills
+## Not extracted
 
-| Skill | Rules it contributes | Status |
-|---|---|---|
-| `skill-name` | Idea 1, Idea 2 | drafted |
+Ideas you skipped on purpose, and why (too specific, disagree, already covered by another learning).

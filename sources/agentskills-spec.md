@@ -5,39 +5,34 @@ year: 2026
 type: standard
 slug: agentskills-spec
 status: digested
-skills: [authoring-skills]
+learnings: [meta/skills/description-is-the-trigger, meta/skills/progressive-disclosure, meta/skills/flat-skill-folders]
 ---
 
 # Agent Skills specification: digest
 
 ## Why this source
 
-This is the shared format that makes one skill folder work in Claude Code, Codex, Gemini CLI and Cursor. Every skill in this repo depends on it.
+This is the shared format that makes one skill folder work in Claude Code, Codex, Gemini CLI and Cursor. Everything in this library depends on it. It's high trust, but the platform docs change often.
 
-## Key ideas
+## Overview
 
-### A skill is a folder with SKILL.md
+- A skill is a folder containing `SKILL.md` (YAML frontmatter with `name` and `description`, then Markdown), plus optional `scripts/`, `references/` and `assets/`.
+- Agents load skills progressively: metadata at startup, the body when triggered, other files on demand.
+- Discovery paths differ per tool. They are recorded in `platforms.json`.
 
-- YAML frontmatter (`name`, `description` required), then Markdown instructions. Optional `scripts/`, `references/` and `assets/`.
-- **Actionable rule:** the folder name equals `name`, which is lowercase-hyphenated and at most 64 characters.
+## Learnings extracted
 
-### Progressive disclosure
-
-- At startup, agents load only `name` and `description`. The body loads when the skill is triggered, and referenced files load only when needed.
-- **Actionable rule:** the description must carry the trigger conditions. Keep the body short, and push depth into `references/`.
-
-### Discovery paths differ per tool
-
-- Claude Code: `.claude/skills`. Codex: `.agents/skills`. Gemini CLI: `.gemini/skills` or `.agents/skills`. Cursor: `.cursor/skills`, `.agents/skills` or `.claude/skills`.
-- **Actionable rule:** keep one canonical copy, and mirror it with symlinks. Keep the paths in one config file (`platforms.json`).
+| Learning | Location | Notes |
+|---|---|---|
+| `meta/skills/description-is-the-trigger` | spec: frontmatter | |
+| `meta/skills/progressive-disclosure` | spec: progressive disclosure | |
+| `meta/skills/flat-skill-folders` | Gemini CLI docs: discovery | Platform quirk. Recheck it over time. |
 
 ## Disagreements and caveats
 
-- Platform docs have changed often (e.g. Codex has used both `.codex/skills` and `.agents/skills`). Recheck the docs when a tool stops finding skills.
+- The docs have moved paths before (Codex has used both `.codex/skills` and `.agents/skills`). Recheck when a tool stops finding skills.
 - Some Cursor versions were reported to miss `.agents/skills`. `.cursor/skills` is the fallback.
 
-## Candidate skills
+## Not extracted
 
-| Skill | Rules it contributes | Status |
-|---|---|---|
-| `authoring-skills` | all of the above | drafted |
+- `allowed-tools`: experimental, and treated differently by each platform.

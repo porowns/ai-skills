@@ -9,7 +9,7 @@ All four platforms read the open Agent Skills format (agentskills.io). To stay p
 | `license` | no | e.g. `MIT`. |
 | `compatibility` | no | Free text on environment needs (e.g. "needs Python 3 and network access"). |
 | `allowed-tools` | no | Experimental, and platforms differ on it. Avoid it in base skills. |
-| `metadata` | no | Free-form map. This repo requires `metadata.version` (semver), and uses `sources` and `updated`. |
+| `metadata` | no | Free-form map. This repo requires `metadata.version` (semver), and uses `learnings` (comma-separated learning ids) and `updated`. |
 
 ## Repo-specific parsing limits
 
@@ -17,7 +17,7 @@ All four platforms read the open Agent Skills format (agentskills.io). To stay p
 
 - `key: value` on one line (quotes are optional).
 - One level of nesting under a key with no value (e.g. `metadata:`).
-- No lists, multi-line strings or anchors. Write lists as comma-separated strings (`sources: "a, b"`).
+- No multi-line strings or anchors. In `SKILL.md`, write lists as comma-separated strings (`learnings: "a/b/c, d/e/f"`) so every platform reads them as plain strings. Learnings, sources and hooks (which only this repo reads) may use inline `[a, b]` lists.
 
 ## Platform quirks
 

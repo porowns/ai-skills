@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterFileEdit": [
+      { "command": "python3 .agents/hooks/{{name}}/hook.py --platform cursor" }
+    ]
+  }
+}

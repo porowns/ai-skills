@@ -4,13 +4,15 @@ description: One or two sentences on what this skill does and the standard it ap
 license: MIT
 metadata:
   version: "0.1.0"
-  sources: "source-slug-1, source-slug-2"
+  learnings: "{{domain}}/topic/learning-one, {{domain}}/topic/learning-two"
   updated: "{{date}}"
 ---
 
 # {{title}}
 
 > **Project overlay:** If a `PROJECT.md` file exists in this skill's folder, read it before applying this skill. It holds the consuming repository's own conventions and learnings. Where it conflicts with this base skill, `PROJECT.md` wins.
+>
+> **Background:** If `references/learnings/` exists, it holds the atomic learnings behind these rules. Open one when you need its reasoning, an exception, or an example.
 
 ## When to apply
 
@@ -19,7 +21,7 @@ metadata:
 
 ## Principles
 
-The short list of rules distilled from the sources. Each rule should be something an agent can act on or check, not a summary of a chapter.
+The rules, synthesized from the learnings listed in `metadata.learnings`. Combine, order and resolve conflicts between them; don't paste them in one after another.
 
 1. **Rule name.** What to do, and briefly why.
 2. **Rule name.** What to do, and briefly why.
@@ -37,9 +39,8 @@ Steps the agent follows when the skill is triggered.
 
 ## Examples
 
-Show one small "before / after" or "do / don't" pair. Keep big examples in `references/`.
+One small "do / don't" pair. Put longer examples in `references/`.
 
 ## References
 
-- [Deeper detail](references/details.md): load only when needed.
-- Sources: see `metadata.sources`; digests live in the base repo under `sources/`.
+- [Deeper detail](references/details.md): open it when <situation>.

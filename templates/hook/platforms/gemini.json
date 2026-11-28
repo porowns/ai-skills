@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "AfterTool": [
+      {
+        "matcher": "write_file|replace",
+        "hooks": [
+          { "type": "command", "name": "{{name}}", "command": "python3 \"$GEMINI_PROJECT_DIR/.agents/hooks/{{name}}/hook.py\" --platform gemini", "timeout": 10000 }
+        ]
+      }
+    ]
+  }
+}

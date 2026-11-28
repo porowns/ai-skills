@@ -1,22 +1,33 @@
 # Agent instructions
 
-This repository is a library of **generic, cross-platform Agent Skills**. It is used as the base layer for other repositories. It contains no application code.
+This repository is a **public** library of generic, cross-platform agent knowledge: atomic learnings, the skills composed from them, and hooks. Other repositories install it as a base layer. It contains no application code.
 
-## What lives where
+## Structure
 
-- `skills/<name>/SKILL.md`: base skills (the open Agent Skills format). Keep `skills/` flat, one folder per skill.
-- `sources/<slug>.md`: digests of books, articles and standards, written in the owner's words.
-- `templates/`: scaffolds. `templates/skill/` for skills, `templates/source.md` for digests.
-- `scripts/skills.py`: the CLI (`list`, `new`, `validate`, `install`, `status`).
-- `platforms.json`: the skill discovery paths for each platform.
+| Path | What | Discovered by agents? |
+|---|---|---|
+| `sources/<slug>.md` | Digest of a book, article or standard: a map of it plus the owner's view | no |
+| `learnings/<domain>/<topic>/<slug>.md` | One atomic rule each: Rule, Why, When not, Example | no (bundled into skills at install) |
+| `skills/<domain>-<topic>/SKILL.md` | Task-sized synthesis of learnings (open Agent Skills format) | yes |
+| `hooks/<domain>/<domain>-<name>/` | Mechanical enforcement of a learning on agent events | when installed |
+| `domains.json` | Allowed domains: `coding`, `writing`, `image`, `meta`, … | |
+| `platforms.json` | Skill and hook paths for each platform | |
+| `scripts/skills.py` | `list`, `new`, `validate`, `install`, `status` | |
+
+The flow is: source → learnings → skills (judgment) and hooks (always enforced).
 
 ## Rules
 
-1. **Use the repo's own skills.** To create or edit a skill, follow `skills/authoring-skills`. To turn reading notes into skills, follow `skills/digesting-sources`.
-2. **Keep base skills generic.** No project names, company names, internal paths or stack assumptions, unless the skill is explicitly about that technology.
-3. **Keep the Project overlay note** at the top of every `SKILL.md`. It is how consuming repos layer in their specifics.
-4. **Only use portable frontmatter**: `name`, `description`, `license`, `compatibility`, `metadata`. Repo data goes under `metadata`: `version` is required, `sources` and `updated` are recommended. Use one-line values only (see `skills/authoring-skills/references/frontmatter.md`).
-5. **Bump `metadata.version`** whenever you change a skill's behavior.
-6. **Don't paste copyrighted text.** Paraphrase, and cite chapter or page.
-7. **Run `python3 scripts/skills.py validate` before committing.** CI runs it too.
-8. **When a platform changes its skill paths,** update `platforms.json` and the table in `README.md`. Don't hard-code paths elsewhere.
+1. **This repo is public. Nothing identifying goes in.** No names of employers, clients, products, codenames, colleagues, internal systems, repos, URLs, paths, tickets or business numbers, and no code or text copied from private work. A lesson from another project or job **must** go through `skills/meta-generalizing-learnings` before it is written here. Never note where a lesson came from, including in commit messages.
+2. **Use the library's own skills:**
+   - reading notes → `meta-digesting-sources`;
+   - lessons from private work → `meta-generalizing-learnings`;
+   - creating or editing skills → `meta-authoring-skills`.
+3. **One learning = one rule.** Skills synthesize several learnings. Never create one skill per learning.
+4. **Domain prefixes.** Skill and hook names start with a domain from `domains.json`. Keep `skills/` flat.
+5. **Keep links in both directions.** Skill `metadata.learnings` ↔ learning `skills:`. Hook `learnings:` ↔ learning `hooks:`. Source `learnings:` ↔ learning `sources:`.
+6. **Keep the Project overlay note** at the top of every `SKILL.md`, and use only portable frontmatter (`name`, `description`, `license`, `compatibility`, `metadata`), with one-line values.
+7. **Bump versions** when behavior changes: `metadata.version` for skills, `version` for hooks.
+8. **Paraphrase sources.** No long verbatim passages from copyrighted works. Write new examples.
+9. **Run `python3 scripts/skills.py validate` before committing.** It checks structure, links and privacy. Fix privacy findings by generalizing the text. Use `privacy:allow` only for a match that is genuinely public.
+10. **Never write private terms into the repo.** The denylist lives outside git (`.private-terms` or `~/.config/skills-library/private-terms`).

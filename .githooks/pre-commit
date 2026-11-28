@@ -1,0 +1,4 @@
+#!/bin/sh
+# Validate structure, cross-links and privacy before every commit.
+# Enable once per clone:  git config core.hooksPath .githooks
+exec python3 "$(git rev-parse --show-toplevel)/scripts/skills.py" validate

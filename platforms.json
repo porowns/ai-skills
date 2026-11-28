@@ -1,26 +1,46 @@
 {
-  "_comment": "Where each AI coding platform discovers Agent Skills (SKILL.md folders). Tools move fast: when a platform changes its paths, update this file only. Paths are relative to the target repo (project scope) or to $HOME (user scope). The first directory in install order receives real files; every other directory gets a symlink (or a copy with --copy).",
-  "install_order": [".agents/skills", ".claude/skills", ".cursor/skills"],
+  "_comment": "Where each AI coding platform discovers Agent Skills (SKILL.md folders). Tools move fast: when a platform changes its paths, update this file only. Paths are relative to the target repo (project scope) or to $HOME (user scope). The first directory in install order receives real files; every other directory gets a symlink (or a copy with --copy). Each platform's 'hooks' entry says which config file a hook's snippet (hooks/<domain>/<name>/platforms/<platform>.json) gets merged into.",
+  "install_order": [
+    ".agents/skills",
+    ".claude/skills",
+    ".cursor/skills"
+  ],
   "platforms": {
     "codex": {
       "label": "OpenAI Codex",
       "project": ".agents/skills",
       "user": ".agents/skills",
-      "docs": "https://developers.openai.com/codex/skills"
+      "docs": "https://developers.openai.com/codex/skills",
+      "hooks": {
+        "project": ".codex/hooks.json",
+        "user": ".codex/hooks.json",
+        "docs": "https://developers.openai.com/codex/hooks",
+        "notes": "Hooks must be trusted via /hooks before they run."
+      }
     },
     "gemini": {
       "label": "Gemini CLI",
       "project": ".agents/skills",
       "user": ".agents/skills",
       "docs": "https://geminicli.com/docs/cli/skills/",
-      "notes": "Also reads .gemini/skills. Only discovers skills one directory deep, so keep skills/ flat."
+      "notes": "Also reads .gemini/skills. Only discovers skills one directory deep, so keep skills/ flat.",
+      "hooks": {
+        "project": ".gemini/settings.json",
+        "user": ".gemini/settings.json",
+        "docs": "https://geminicli.com/docs/hooks/"
+      }
     },
     "cursor": {
       "label": "Cursor",
       "project": ".agents/skills",
       "user": ".agents/skills",
       "docs": "https://cursor.com/docs/skills",
-      "notes": "Also reads .cursor/skills and .claude/skills. Some Cursor versions have been reported to miss .agents/skills; if so, install with --platforms cursor-native."
+      "notes": "Also reads .cursor/skills and .claude/skills. Some Cursor versions have been reported to miss .agents/skills; if so, install with --platforms cursor-native.",
+      "hooks": {
+        "project": ".cursor/hooks.json",
+        "user": ".cursor/hooks.json",
+        "docs": "https://cursor.com/docs/hooks"
+      }
     },
     "cursor-native": {
       "label": "Cursor (.cursor/skills fallback)",
@@ -32,8 +52,18 @@
       "label": "Claude Code",
       "project": ".claude/skills",
       "user": ".claude/skills",
-      "docs": "https://code.claude.com/docs/en/skills"
+      "docs": "https://code.claude.com/docs/en/skills",
+      "hooks": {
+        "project": ".claude/settings.json",
+        "user": ".claude/settings.json",
+        "docs": "https://code.claude.com/docs/en/hooks"
+      }
     }
   },
-  "default_platforms": ["claude", "codex", "gemini", "cursor"]
+  "default_platforms": [
+    "claude",
+    "codex",
+    "gemini",
+    "cursor"
+  ]
 }

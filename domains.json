@@ -1,0 +1,9 @@
+{
+  "_comment": "Knowledge domains. Every skill and hook name starts with '<domain>-', and every learning lives under learnings/<domain>/. Add a domain here before you use it.",
+  "domains": {
+    "coding": "Software engineering: design, code quality, testing, tooling and agent hooks.",
+    "writing": "Creative writing: craft, structure, voice, revision.",
+    "image": "Image generation: prompting, composition, style, iteration.",
+    "meta": "Working with this library itself: authoring skills, digesting sources, generalizing learnings."
+  }
+}

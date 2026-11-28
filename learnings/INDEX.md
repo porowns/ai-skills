@@ -94,3 +94,77 @@ Working with this library itself: authoring skills, digesting sources, generaliz
 - [Atomic learnings compose into task-sized skills](meta/skills/learnings-are-not-skills.md) - `meta-authoring-skills`, `meta-digesting-sources`
 - [Adapt base skills through overlays, not edits](meta/skills/overlay-not-edit.md) - `meta-adapting-skills`
 - [Load detail only when it is needed](meta/skills/progressive-disclosure.md) - `meta-authoring-skills`
+
+## writing
+
+Writing craft for fiction and narrative nonfiction: story structure, narration, style, chronicles and news, persuasion, and community mythology.
+
+### journalism
+
+- [Cover your own side's failures, and hold its leaders to their word](writing/journalism/cover-your-own-failures.md) - `writing-chronicles`, `writing-persuasion`
+- [Use the inverted pyramid for operational news](writing/journalism/inverted-pyramid.md) - `writing-chronicles`
+- [A regular publication is a ritual](writing/journalism/publication-as-ritual.md) - `writing-chronicles`, `writing-community-mythology`
+- [Keep news, opinion and fiction visibly separate](writing/journalism/separate-the-modes.md) - `writing-chronicles`, `writing-persuasion`
+- [News must be verified and proportional](writing/journalism/verify-and-proportion.md) - `writing-chronicles`
+
+### mythology
+
+- [Belonging is built from small, repeated signals](writing/mythology/belonging-cues.md) - `writing-community-mythology`, `writing-chronicles`
+- [Turn defining moments into relics and rituals](writing/mythology/deed-to-relic.md) - `writing-community-mythology`
+- [Inherit a larger story; add your own chapter](writing/mythology/inherit-a-larger-story.md) - `writing-community-mythology`
+- [Memorials honor what the fallen stood for](writing/mythology/memorials-praise-the-cause.md) - `writing-community-mythology`, `writing-persuasion`
+- [Founding myths that admit cost last longer](writing/mythology/myths-admit-cost.md) - `writing-community-mythology`
+- [Retell the founding story as "this happened to you"](writing/mythology/retell-in-first-person.md) - `writing-community-mythology`
+- [Audit the seven pieces of a belief system](writing/mythology/seven-pieces-of-belief.md) - `writing-community-mythology`
+- [Shared stories hold a group together beyond personal acquaintance](writing/mythology/stories-scale-groups.md) - `writing-community-mythology`
+- [Traditions are invented, so invent them deliberately](writing/mythology/traditions-are-made.md) - `writing-community-mythology`
+
+### narration
+
+- [Let speech reveal character, briefly](writing/narration/dialogue-reveals-character.md) - `writing-narration`, `writing-chronicles`
+- [End on an image, not a total](writing/narration/end-on-an-image.md) - `writing-narration`, `writing-chronicles`
+- [Leave the background in shadow](writing/narration/fraught-with-background.md) - `writing-narration`
+- [Alternate scene and summary to control time](writing/narration/scene-and-summary.md) - `writing-narration`
+- [Choose one point of view and hold it](writing/narration/single-point-of-view.md) - `writing-narration`, `writing-chronicles`
+- [Tell the mass through the one](writing/narration/the-one-not-the-mass.md) - `writing-narration`, `writing-chronicles`, `writing-community-mythology`
+- [Understate under pressure](writing/narration/understatement.md) - `writing-narration`, `writing-chronicles`
+
+### pattern
+
+- [Give recurring figures epithets](writing/pattern/epithets.md) - `writing-chronicles`, `writing-community-mythology`
+- [Mean something by breaking the pattern](writing/pattern/meaningful-variation.md) - `writing-chronicles`, `writing-narration`
+- [Publish lists of names](writing/pattern/name-lists.md) - `writing-chronicles`, `writing-community-mythology`
+- [Write refrains people can say together](writing/pattern/spoken-refrains.md) - `writing-community-mythology`, `writing-persuasion`
+- [Build recurring type-scenes your readers learn](writing/pattern/type-scenes.md) - `writing-chronicles`, `writing-community-mythology`
+
+### persuasion
+
+- [In-world propaganda is fiction; manipulating real people is not](writing/persuasion/fiction-not-manipulation.md) - `writing-persuasion`, `writing-community-mythology`
+- [Use a parable to deliver a hard truth](writing/persuasion/parables-for-hard-truths.md) - `writing-persuasion`
+- [Integration before agitation](writing/persuasion/plow-before-sowing.md) - `writing-persuasion`
+- [Rally people by making the hardship the honor](writing/persuasion/rally-with-hardship.md) - `writing-persuasion`
+- [Make the reader the hero and the group the guide](writing/persuasion/reader-is-the-hero.md) - `writing-persuasion`
+- [Make messages simple, unexpected and concrete](writing/persuasion/sticky-ideas.md) - `writing-persuasion`, `writing-community-mythology`
+
+### revision
+
+- [Cut ruthlessly: every word must earn its place](writing/revision/cut-ruthlessly.md) - `writing-prose-style`
+- [Revise by reading as a stranger](writing/revision/read-as-a-stranger.md) - `writing-narration`, `writing-prose-style`
+
+### structure
+
+- [Always escalate; never repeat a beat](writing/structure/always-escalate.md) - `writing-story-structure`, `writing-chronicles`
+- [Link beats with "therefore" and "but", not "and then"](writing/structure/causation-not-sequence.md) - `writing-story-structure`, `writing-chronicles`
+- [Every character wants something, and something is in the way](writing/structure/characters-want-something.md) - `writing-story-structure`
+- [A story event changes a value](writing/structure/events-change-a-value.md) - `writing-story-structure`
+- [Drama lives in the gap between expectation and result](writing/structure/expectation-gap.md) - `writing-story-structure`
+- [The best opponent wants the same thing, and is competent](writing/structure/opponent-wants-the-same.md) - `writing-story-structure`, `writing-community-mythology`
+- [Reluctant leaders are more believable than eager ones](writing/structure/reluctant-heroes.md) - `writing-story-structure`, `writing-community-mythology`
+- [Start as close to the end as possible](writing/structure/start-close-to-the-end.md) - `writing-story-structure`, `writing-chronicles`
+
+### style
+
+- [Choose the register deliberately, and save the epic one](writing/style/choose-the-register.md) - `writing-prose-style`, `writing-community-mythology`, `writing-chronicles`
+- [Sentence tools: subject and verb first, strong words last](writing/style/sentence-tools.md) - `writing-prose-style`
+- [Keep ceremonial texts short; save anaphora for the climax](writing/style/short-memorials.md) - `writing-prose-style`, `writing-persuasion`
+- [Write for the ear](writing/style/write-for-the-ear.md) - `writing-prose-style`

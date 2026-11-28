@@ -18,3 +18,4 @@ To start, give your agent your notes and say *"digest these notes on <source>"*.
 |---|---|---|
 | [agentskills-spec](agentskills-spec.md) | Agent Skills open specification and platform docs | digested |
 | [dont-make-me-think-course](dont-make-me-think-course.md) | Usability course built on Krug, Norman, Nielsen, *Refactoring UI*, Wroblewski and others | digested |
+| [legend-making-field-manual](legend-making-field-manual.md) | Field manual on chronicles, news, persuasion and myth-making, built on scripture, epic, saga, journalism and community-building literature | digested |

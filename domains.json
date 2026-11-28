@@ -3,7 +3,7 @@
   "domains": {
     "coding": "Software engineering: design, code quality, testing, tooling and agent hooks.",
     "design": "Interaction, UX and visual design: usability, interface copy, hierarchy, navigation, errors, forms.",
-    "writing": "Creative writing: craft, structure, voice, revision.",
+    "writing": "Writing craft for fiction and narrative nonfiction: story structure, narration, style, chronicles and news, persuasion, and community mythology.",
     "image": "Image generation: prompting, composition, style, iteration.",
     "meta": "Working with this library itself: authoring skills, digesting sources, generalizing learnings."
   }

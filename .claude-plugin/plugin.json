@@ -1,0 +1,5 @@
+{
+  "name": "skills-library",
+  "description": "Generic, source-backed Agent Skills meant as a base layer for project-specific adaptation.",
+  "version": "0.1.0"
+}

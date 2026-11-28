@@ -1,0 +1,11 @@
+{
+  "name": "skills-library",
+  "owner": { "name": "porowns" },
+  "plugins": [
+    {
+      "name": "skills-library",
+      "source": "./",
+      "description": "Generic, source-backed Agent Skills meant as a base layer for project-specific adaptation."
+    }
+  ]
+}

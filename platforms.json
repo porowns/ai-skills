@@ -1,0 +1,39 @@
+{
+  "_comment": "Where each AI coding platform discovers Agent Skills (SKILL.md folders). Tools move fast: when a platform changes its paths, update this file only. Paths are relative to the target repo (project scope) or to $HOME (user scope). The first directory in install order receives real files; every other directory gets a symlink (or a copy with --copy).",
+  "install_order": [".agents/skills", ".claude/skills", ".cursor/skills"],
+  "platforms": {
+    "codex": {
+      "label": "OpenAI Codex",
+      "project": ".agents/skills",
+      "user": ".agents/skills",
+      "docs": "https://developers.openai.com/codex/skills"
+    },
+    "gemini": {
+      "label": "Gemini CLI",
+      "project": ".agents/skills",
+      "user": ".agents/skills",
+      "docs": "https://geminicli.com/docs/cli/skills/",
+      "notes": "Also reads .gemini/skills. Only discovers skills one directory deep, so keep skills/ flat."
+    },
+    "cursor": {
+      "label": "Cursor",
+      "project": ".agents/skills",
+      "user": ".agents/skills",
+      "docs": "https://cursor.com/docs/skills",
+      "notes": "Also reads .cursor/skills and .claude/skills. Some Cursor versions have been reported to miss .agents/skills; if so, install with --platforms cursor-native."
+    },
+    "cursor-native": {
+      "label": "Cursor (.cursor/skills fallback)",
+      "project": ".cursor/skills",
+      "user": ".cursor/skills",
+      "docs": "https://cursor.com/docs/skills"
+    },
+    "claude": {
+      "label": "Claude Code",
+      "project": ".claude/skills",
+      "user": ".claude/skills",
+      "docs": "https://code.claude.com/docs/en/skills"
+    }
+  },
+  "default_platforms": ["claude", "codex", "gemini", "cursor"]
+}

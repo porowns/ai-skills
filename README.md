@@ -2,7 +2,7 @@
 
 A personal, public library of **generic AI agent knowledge**, digested from books, articles and experience, and kept portable across **Claude Code, Cursor, OpenAI Codex and Gemini CLI**.
 
-It covers several domains (coding, creative writing, image generation and more). Each one is built from **atomic learnings**, which are composed into task-sized **skills** and, where a rule must always be enforced, **hooks**. Projects install the skills and hooks as a base layer, then adapt them locally without forking.
+It covers several domains (coding, interface design, creative writing, image generation and more). Each one is built from **atomic learnings**, which are composed into task-sized **skills** and, where a rule must always be enforced, **hooks**. Projects install the skills and hooks as a base layer, then adapt them locally without forking.
 
 ```
    books, articles, standards              lessons from your own work
@@ -33,7 +33,7 @@ It covers several domains (coding, creative writing, image generation and more).
 | Path | Purpose |
 |---|---|
 | `sources/` | One digest per source: a map of it, which learnings it produced, your disagreements. |
-| `learnings/<domain>/<topic>/` | Atomic learnings. Not discovered by agents directly. |
+| `learnings/<domain>/<topic>/` | Atomic learnings, each a short readable lesson. Browse them in [`learnings/INDEX.md`](learnings/INDEX.md). Not discovered by agents directly. |
 | `skills/<domain>-<topic>/` | Skills (open Agent Skills format). Flat, with a domain prefix. |
 | `hooks/<domain>/<domain>-<name>/` | Portable hook script, plus a config snippet for each platform. |
 | `templates/` | Scaffolds used by `scripts/skills.py new`. |

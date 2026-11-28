@@ -10,14 +10,29 @@ hooks: []
 updated: 2026-11-28
 ---
 
-**Rule:** Keep SKILL.md under about 500 lines. Put long examples, tables and edge cases in `references/`, and link to each file with the situation in which to open it.
+# Load detail only when it is needed
 
-**Why:** Skills load in stages: metadata always, the body when triggered, references only on demand. A short body leaves context for the actual task.
+> **Rule:** Keep SKILL.md short (under about 500 lines), move long examples, tables and edge cases into references/, and link each file with the situation in which to open it.
 
-**When not:** A small skill that fits comfortably in one file doesn't need a `references/` folder.
+Skills load in stages: the metadata always, the body when the skill is triggered, and reference files only when the body points to them and the task needs them. This is called **progressive disclosure**, and it lets a skill hold a lot of knowledge while costing little context until it's used.
 
-**Example:**
+## Why it works
 
-```
-- [Migration edge cases](references/migrations.md): open it when a schema change drops a column.
-```
+Context is shared with the actual task. A short body leaves room for the code, documents and conversation the agent is working on, and on-demand references mean depth is available without being paid for up front.
+
+## When it doesn't apply
+
+A small skill that fits comfortably in one file doesn't need a references folder.
+
+## Example
+
+In SKILL.md, a line such as `- [Migration edge cases](references/migrations.md): open it when a schema change drops a column.` The edge cases cost nothing until that situation comes up.
+
+## Go deeper
+
+- [Agent Skills specification digest](../../../sources/agentskills-spec.md): progressive disclosure.
+
+## Related
+
+- [The description is the trigger](description-is-the-trigger.md)
+- [Atomic learnings compose into task-sized skills](learnings-are-not-skills.md)

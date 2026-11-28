@@ -10,20 +10,30 @@ hooks: []
 updated: 2026-11-28
 ---
 
-**Rule:** Mark each learning with the enforcement it needs:
-- `hook` if it must happen every time at an agent event and can be checked mechanically;
-- `check` if a linter or CI can verify it after the fact;
-- `skill` if it needs judgment;
-- `none` if it's background knowledge.
+# Choose how a learning is enforced
 
-**Why:** Agents treat skills as guidance and sometimes skip them. Hooks always run, but they are blunt and differ between platforms. Using the lightest tool that reliably works keeps hooks few and skills focused.
+> **Rule:** Mark each learning with the enforcement it needs: hook (must happen every time at an agent event, mechanically checkable), check (lint or CI can verify it), skill (needs judgment), or none (background knowledge).
 
-**When not:** Creative domains (writing, images) rarely have mechanically checkable rules. Default those to `skill`.
+There are several ways to make an agent follow a rule, and they differ in strength and cost. Skills are guidance, and agents sometimes skip them. Hooks run every time on events like "after a file edit", but they're blunt and configured differently on every platform. Lint and CI checks verify after the fact.
 
-**Example:**
+Picking the lightest mechanism that reliably works keeps hooks few and skills focused.
 
-```
-"Never commit secrets"          -> hook (before a commit/shell call) + check (CI scan)
-"Run the formatter after edits" -> hook (after a file edit)
-"Name things by intent"         -> skill
-```
+## Why it works
+
+Matching the mechanism to the rule avoids two failure modes: important invariants left to an agent's judgment, and judgment calls turned into rigid scripts that block legitimate work.
+
+## When it doesn't apply
+
+Creative domains (writing, images) rarely have mechanically checkable rules, so default those to skill.
+
+## Example
+
+"Never commit secrets" becomes a hook (before a commit or shell call) plus a check (a CI scan). "Run the formatter after edits" becomes a hook (after a file edit). "Name things by intent" stays a skill.
+
+## Go deeper
+
+- Generalized from building this library.
+
+## Related
+
+- [Atomic learnings compose into task-sized skills](../skills/learnings-are-not-skills.md)

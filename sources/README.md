@@ -17,3 +17,4 @@ To start, give your agent your notes and say *"digest these notes on <source>"*.
 | Slug | Source | Status |
 |---|---|---|
 | [agentskills-spec](agentskills-spec.md) | Agent Skills open specification and platform docs | digested |
+| [dont-make-me-think-course](dont-make-me-think-course.md) | Usability course built on Krug, Norman, Nielsen, *Refactoring UI*, Wroblewski and others | digested |

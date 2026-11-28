@@ -10,15 +10,28 @@ hooks: []
 updated: 2026-11-28
 ---
 
-**Rule:** In a consuming repo, write project-specific rules in `<skill>/PROJECT.md`. Never edit the installed base files.
+# Adapt base skills through overlays, not edits
 
-**Why:** If the base stays untouched, library updates can replace it safely while the project's own knowledge survives. Edited base files block updates or get overwritten.
+> **Rule:** In a project that installs base skills, write its own rules in the skill's PROJECT.md, and never edit the installed base files.
 
-**When not:** When the base rule is wrong *everywhere*, fix it in the library instead, and reinstall.
+Base skills are generic. Each project has its own conventions, stack and history. If a project edits the installed SKILL.md directly, every future library update either overwrites those edits or is blocked by them. A separate PROJECT.md overlay, which the base skill tells the agent to read first, keeps the two apart.
 
-**Example:**
+## Why it works
 
-```
-.agents/skills/coding-testing/SKILL.md     <- base, replaced on update
-.agents/skills/coding-testing/PROJECT.md   <- "this repo uses table-driven tests in tests/unit/"
-```
+The base can be updated freely while the project's own knowledge survives, and the overlay shows exactly how this project differs from the general standard.
+
+## When it doesn't apply
+
+When a base rule is wrong *everywhere*, fix it in the library and reinstall, instead of overriding it in every project.
+
+## Example
+
+In a project's .agents/skills/coding-testing/ folder, SKILL.md is the base (replaced on update), and PROJECT.md says "this repo uses table-driven tests in tests/unit/".
+
+## Go deeper
+
+- Generalized from building this library.
+
+## Related
+
+- [Generalize lessons from private work before publishing](../privacy/generalize-before-publishing.md)

@@ -10,16 +10,28 @@ hooks: []             # hooks that enforce it
 updated: {{date}}
 ---
 
-**Rule:** One imperative sentence an agent can follow or check.
+# {{title}}
 
-**Why:** The reasoning in two or three sentences, in your own words.
+> **Rule:** One imperative sentence a person or an agent can follow or check.
 
-**When not:** Where the rule doesn't apply, or what it trades off.
+Explain the idea in plain language, as if teaching a colleague who hasn't read the source. One to three short paragraphs: what the idea is, and what goes wrong without it.
 
-**Example:**
+## Why it works
 
-```
-Small, neutral illustration: generic domain (orders, users, widgets), no real project code.
-```
+The reasoning, mechanism or evidence, in your own words. Say how strong the evidence is.
 
-**Notes:** Source location (chapter or page), and any disagreements with other learnings. Optional.
+## When it doesn't apply
+
+Limits, trade-offs and exceptions.
+
+## Example
+
+A newly written illustration in a neutral domain (a to-do app, an online store, a recipe site). Never use code or text copied from the source or from private work.
+
+## Go deeper
+
+- Where this comes from (the original author and work), and where to find it in the digest's source (chapter or section).
+
+## Related
+
+- [Another learning](../topic/slug.md): how it connects.
